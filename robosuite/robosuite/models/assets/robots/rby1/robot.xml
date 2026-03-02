@@ -1659,8 +1659,8 @@
                                                                     <geom type="mesh" mesh="EE_FINGER_1" rgba="0.27451 0.27451 0.27451 1" contype="0" conaffinity="0" group="1" name="static_r_f2_1" />
                                                                 </body>
                                                                 <body name="right_eef" pos="0 0 -0.1261" quat="1 0 0 0">
-                                                                    <camera mode="fixed" name="eye_in_right_hand" pos="0.05 0 0" quat="0 0.707108 0.707108 0" fovy="75"/>
-                                                                    <geom name="eye_in_right_hand_vis" type="sphere" size="0.01" pos="0.05 0 0" rgba="0 1 0 0.5" group="1" contype="0" conaffinity="0"/>
+                                                                    <camera mode="fixed" name="eye_in_right_hand" pos="0 0.05 -0.04" quat="1 0 0 0" fovy="75"/>
+                                                                    <geom name="eye_in_right_hand_vis" type="sphere" size="0.01" pos="0 0.05 -0.04" rgba="0 1 0 0.5" group="1" contype="0" conaffinity="0"/>
                                                                 </body>
                                                             </body>
                                                         </body>

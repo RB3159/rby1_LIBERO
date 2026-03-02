@@ -81,8 +81,7 @@ def get_libero_wrist_image(obs, resize_size):
     if isinstance(resize_size, int):
         resize_size = (resize_size, resize_size)
     img = obs["robot0_eye_in_right_hand_image"]
-    #img = img[::-1, ::-1]  # IMPORTANT: rotate 180 degrees to match train preprocessing
-    img = np.rot90(img, 3)
+    img = np.rot90(img, 3)  # 90 degrees CW to match RBY1 gripper camera orientation
     img = resize_image(img, resize_size)
     return img
 

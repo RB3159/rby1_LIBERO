@@ -1,1 +1,6 @@
 __pycache__/
+*.pyc
+*.egg-info/
+.eggs/
+*.log
+*.tar.gz
