@@ -257,6 +257,8 @@ e.g., action=0.8 → delta=0.8×0.05=0.04m
 
 ## License
 
+This repository is released under the [Apache License 2.0](LICENSE).
+
 Based on:
 - MolmoAct: Apache 2.0 License
 - LIBERO: MIT License
